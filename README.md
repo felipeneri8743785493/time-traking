@@ -8,7 +8,7 @@ Para ejecutar este proyecto localmente, sigue estos pasos:
    ```  
 2. Navega al directorio del proyecto:
    ```bash
-   cd time-tracking-dashboard
+   cd 
    ```
 3. Instala las dependencias:
    ```bash
@@ -20,5 +20,6 @@ Para ejecutar este proyecto localmente, sigue estos pasos:
    ```
 
 ## Author
+
 
 Felipe Neri Vargas
